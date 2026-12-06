@@ -224,11 +224,11 @@ Reflection
 
 ## Reflection — Paragraph
 
-Working on the web version made me realize how much work goes into making a seemingly simple interaction feel natural. Tapping a filler word is easy for the user, but the transcript, timestamps and video playback all have to stay in sync.
+One of the things I found most interesting about this project was the difference between designing an interaction in Figma and actually implementing it. When we designed transcript editing, tapping a word to remove it seemed pretty straightforward. It wasn't until I started building the web application that I realized how much complexity was involved in making that interaction work.
 
 ## Reflection — Paragraph 2
 
-If I did this project again, I would start testing the video editing functionality earlier. We spent longer than expected getting the playback to reflect edits, and I would have liked more time to get feedback from creators once the app was working.
+In retrospect, I wish we had started implementing and testing some of our more ambitious features earlier. We spent a lot of time debugging toward the end of the semester, which limited how much feedback we could get on the working application. I would have loved to see how creators actually incorporated Cutroom into their everyday editing process.
 
 ## Reflection — Paragraph 3
 
