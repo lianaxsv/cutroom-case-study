@@ -60,7 +60,7 @@ The problem with timeline editing
 
 ## Problem — Paragraph
 
-When someone records a Reel explaining a topic, the footage often looks almost identical from one second to the next. A mistake is easy to hear but difficult to locate on a timeline. Finding it, splitting the footage and checking the result can mean replaying the same part of the video many times.
+When someone records a video explaining a topic, the video tends to look almost identical from one second to the next. A mistake is easy to hear when you watch the entire video, but difficult to locate when you need to find it in relation to the timeline. Finding it, splitting the footage, and checking the result can mean replaying the same part of a video many times.
 
 ## Problem — Interview quote
 
@@ -124,7 +124,7 @@ We began with individual sketches, and then brought these ideas together in the 
 
 ## Design process — Paragraph 2
 
-In the high-fidelity prototype, we focused on making the result of each action visible. Feedback from our TA mentor also made us reconsider how we communicated pacing: users needed to understand what shortening a pause would actually change.
+In the high-fidelity prototype, we focused on making the result of each action visible. Our TA also pointed out that our original pacing controls were confusing, so we made it clearer how adjusting the pacing would affect the video.
 
 ## Transcript editing — Label
 
@@ -136,11 +136,11 @@ Editing through the transcript
 
 ## Transcript editing — Paragraph
 
-Instead of looking for a filler word on a timeline, a creator can find it in the transcript. Tapping the text jumps to the relevant moment in the preview. Highlighting different suggestions in context lets a user make a decision without losing track of the surrounding sentence.
+Rather than having to scrub through the video to find a mistake, users can read through the transcript and tap a word to jump to that part of the video. We also highlight potential filler words, pauses, and retakes so users can easily identify them.
 
 ## Transcript editing — Paragraph 2
 
-The undo control matters here because removing the wrong word can change the meaning of an explanation.
+Users can preview a suggested cut before removing it and undo the edit if they change their mind.
 
 ## Transcript editing — Image caption
 
@@ -156,7 +156,7 @@ Reviewing suggested cuts
 
 ## Swipe review — Paragraph
 
-We separated suggestions into individual cards. The user swipes left to cut or right to keep, with an option to undo. This keeps the decision focused on one piece of footage at a time, rather than requiring someone to review a long list of cuts all at once.
+We separated suggestions into individual cards. The user swipes left to cut or right to keep, with an option to undo. Presenting one suggested edit at a time helps reduce decision fatigue, since users don't have to review a long list of cuts all at once.
 
 ## Swipe review — Image caption
 
@@ -172,7 +172,7 @@ Reordering content beats
 
 ## Story structure — Paragraph
 
-We grouped the footage into named content beats. For example, a creator explaining coffee can move the section about the crash earlier in the video without manually selecting every frame in that section. The goal was to keep the interaction close to how someone thinks about the story.
+We wanted users to be able to rearrange their videos without having to manually split and move multiple clips. We divided the video into sections based on what the creator was talking about. Users can then drag these sections into a different order, and the video updates accordingly.
 
 ## Story structure — Image caption
 
@@ -188,7 +188,7 @@ Comparing and restoring edits
 
 ## Compare and export — Paragraph
 
-The final comparison keeps the original and edited versions accessible, alongside a list of edits. Instead of treating export as an irreversible decision, users can revisit a specific cut and restore it before exporting.
+Before exporting, users can watch the original and edited videos side by side. We also show a list of the edits they've made so they can restore anything they've accidentally removed or decide to keep certain parts of the video.
 
 ## Compare and export — Image caption
 
