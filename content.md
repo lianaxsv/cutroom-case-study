@@ -84,7 +84,7 @@ What creators actually wanted
 
 ## Research — Paragraph
 
-Our team interviewed nine creators with different levels of editing experience. I interviewed a few of them, and worked on synthesizing the findings and documenting how they should inform the design. What stood out was that people wanted help with repetitive tasks, but didn't necessarily want editing decisions made for them automatically.
+We interviewed nine people with different levels of video editing experience. I conducted some of the interviews and brought the findings together in our project documentation. I was surprised by how often people brought up having to replay the same footage. They wanted help finding mistakes, but they still wanted to decide what to remove.
 
 ## Research — Subheading
 
@@ -204,15 +204,15 @@ My role in Cutroom
 
 ## My contribution — Paragraph
 
-I worked primarily on synthesizing user research, writing our project documentation, and making the reasoning behind our interface choices clear. I also contributed to the prototype and implementation process with my teammates.
+I interviewed several of our participants and wrote most of the project documentation, including the research findings and how they influenced our design. I also implemented most of our initial web application.
 
 ## My contribution — Paragraph 2
 
-One of my priorities was explaining why we kept manual control in a tool that suggests edits automatically. The preview, undo and comparison interactions were important to that argument: they gave users a way to understand and reverse changes rather than simply trusting an automated result.
+My work on the web version included getting video import, transcription, transcript-based cuts and the edited video preview to work together. One of the harder parts was making sure that changing the transcript or rearranging sections actually changed the video playback, rather than just updating what appeared on screen.
 
 ## My contribution — Paragraph 3
 
-During implementation, I contributed to testing the editing workflow and identifying issues with transcript detection, playback and the synchronization of edits. Our team ultimately moved from React Native and Expo to SwiftUI to make it easier to iterate on an actual iPhone.
+We eventually moved to a native SwiftUI app because testing and iterating directly on an iPhone was easier. Much of the editing workflow I had built for the web version was reused as a foundation for the Swift version. I also helped test the editing behavior and identify issues with the transcript highlights and playback.
 
 ## Reflection — Section label
 
@@ -224,11 +224,11 @@ Reflection
 
 ## Reflection — Paragraph
 
-Cutroom changed how I thought about video editing interfaces. Removing a filler word is conceptually simple, even though the underlying video operation is not. A good interface should make the simpler idea visible without hiding the consequences of the action.
+Working on the web version made me realize how much work goes into making a seemingly simple interaction feel natural. Tapping a filler word is easy for the user, but the transcript, timestamps and video playback all have to stay in sync.
 
 ## Reflection — Paragraph 2
 
-If I revisited this project, I would test the more technically complex interactions earlier, particularly whether edits sound natural when played back. That would leave more time to evaluate the interface with creators and refine the details.
+If I did this project again, I would start testing the video editing functionality earlier. We spent longer than expected getting the playback to reflect edits, and I would have liked more time to get feedback from creators once the app was working.
 
 ## Reflection — Paragraph 3
 
@@ -240,7 +240,7 @@ Project visuals are from our team presentation and prototypes.
 
 ## Project details — Value 1
 
-Research synthesis, design documentation, prototyping and implementation support
+User interviews, research and documentation, lead implementation of the web prototype
 
 ## Project details — Value 2
 
