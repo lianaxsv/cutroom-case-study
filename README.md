@@ -1,5 +1,5 @@
 # Cutroom case study
 
-Individual portfolio for CIS 4120, Fall 2026. Team project by Liana Veerasamy, Jason Fang, and Advit Ranawade.
+Individual portfolio for CIS 4120, Fall 2026.
 
-AI assistance: ChatGPT assisted with website preparation and code; prototype and implementation AI use is documented in the course submission.
+ChatGPT assisted with the website’s layout, styling, and implementation using project details, content, and design preferences I provided.
