@@ -60,7 +60,7 @@ The problem with timeline editing
 
 ## Problem — Paragraph
 
-When someone records a Reel explaining a topic, the footage often looks almost identical from one second to the next. A mistake is easy to hear but difficult to locate on a timeline. Finding it, splitting the footage and checking the result can mean replaying the same sentence several times.
+When someone records a Reel explaining a topic, the footage often looks almost identical from one second to the next. A mistake is easy to hear but difficult to locate on a timeline. Finding it, splitting the footage and checking the result can mean replaying the same part of the video many times.
 
 ## Problem — Interview quote
 
@@ -84,7 +84,7 @@ What creators actually wanted
 
 ## Research — Paragraph
 
-Our team interviewed nine creators with different levels of editing experience. I worked on synthesizing the findings and documenting how they should inform the design. What stood out was that people wanted help with repetitive tasks, but didn't necessarily want editing decisions made for them.
+Our team interviewed nine creators with different levels of editing experience. I interviewed a few of them, and worked on synthesizing the findings and documenting how they should inform the design. What stood out was that people wanted help with repetitive tasks, but didn't necessarily want editing decisions made for them automatically.
 
 ## Research — Subheading
 
@@ -92,7 +92,7 @@ Finding mistakes
 
 ## Research — Paragraph 2
 
-Repeatedly watching footage to find a mistake was a common frustration, particularly when comparing similar takes.
+Repeatedly watching footage to find a mistake was a common point of friction, especially when comparing similar takes.
 
 ## Research — Subheading 2
 
@@ -100,7 +100,7 @@ Control over cuts
 
 ## Research — Paragraph 3
 
-Participants wanted to preview suggested cuts. Some pauses were intentional and made explanations easier to follow.
+Participants wanted to preview suggested cuts. Some pauses were intentional and made explanations easier to follow. 
 
 ## Research — Subheading 3
 
@@ -116,11 +116,11 @@ Design process
 
 ## Design process — Heading
 
-From sketches to prototype
+Sketches to prototypes
 
 ## Design process — Paragraph
 
-We began with individual sketches, then brought our ideas together into a low-fidelity flow. We kept the wireframes grayscale so we could evaluate navigation and the editing interactions before spending time on styling.
+We began with individual sketches, and then brought these ideas together in the lo-fi flow. We kept the wireframes grayscale so we could evaluate navigation and the editing interactions before spending time on styling.
 
 ## Design process — Paragraph 2
 
